@@ -1,0 +1,76 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: lightgray;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+.red {
+    background-color: none;
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+.btn {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+.parent_div {
+    background-color:bisque;
+    border: none;
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+}
+h1.Hello {
+    padding: 10px;
+    color: blue;
+    text-align: center;
+}
+p.Lorem {
+    background-color: mintcream;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333333;
+    padding: 15px;
+    border-radius: 10px;
+}
+.parent_div .pd {
+    border: none;
+    padding: 15px;
+    background-color: lavender;
+    border-radius: 15px;
+}
+.div2 {
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    background-color: lightyellow;
+    margin-top: 20px;
+}
+.div2 .bismillah {
+    font-size: 18px;
+    color: darkgreen;
+}
+.mydiv {
+    display: flex;
+    border: none;
+    padding: 15px;
+    background-color: lightcyan;
+    border-radius: 15px;
+    margin-top: 20px;
+}
